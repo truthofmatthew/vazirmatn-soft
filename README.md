@@ -12,6 +12,8 @@ I made it for my own projects first, then decided to share it. Dedicated to the 
 
 [Download](https://github.com/truthofmatthew/vazirmatn-soft/releases/latest) · [Install](#install) · [Use on the web](#use-on-the-web) · [Weights](#weights) · [Design details](#design-details) · [License](#credits-and-license)
 
+For more, including a type tester and a live Ghalatyab demo, see the [Vazirmatn Soft page](https://truthofmatthew.com/projects/vazirmatn-soft/).
+
 <p align="center"><img src="docs/images/morph.gif" alt="A square stroke end and a sharp corner rounding into Vazirmatn Soft" width="640"></p>
 
 <img src="docs/images/comparison.png" alt="The same words in Vazirmatn and Vazirmatn Soft" width="880">

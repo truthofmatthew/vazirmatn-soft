@@ -14,6 +14,8 @@
 
 [دریافت](https://github.com/truthofmatthew/vazirmatn-soft/releases/latest) · [نصب](#نصب) · [استفاده در وب](#استفاده-در-وب) · [وزن‌ها](#وزن‌ها) · [جزئیات طراحی](#جزئیات-طراحی) · [مجوز](#سازندگان-و-مجوز)
 
+برای اطلاعات بیشتر، از جمله امتحان فونت و نمونهٔ زندهٔ غلط‌یاب، [صفحهٔ وزیرمتن نرم](https://truthofmatthew.com/projects/vazirmatn-soft/fa/) را ببینید.
+
 </div>
 
 <p align="center"><img src="docs/images/morph.gif" alt="گرد شدن سر حرکت و گوشهٔ تیز در وزیرمتن نرم" width="640"></p>
