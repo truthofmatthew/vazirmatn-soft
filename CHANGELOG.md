@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Fixed the `@font-face` CSS files of the Ghalatyab editions (1.2.0 shipped them broken). The fonts are unchanged
+
 ## 1.2.0
 
 - New editions `misc/Ghalatyab` and `misc/Ghalatyab-Notes`: Vazirmatn Soft with the proofreading rules of [Ghalatyab](https://github.com/mallahyari/ghalatyab) by Mehdi Allahyari. They underline Persian spelling and half-space mistakes; the Notes edition also writes the right letter under the wrong one. All 9 weights: woff2 and CSS in `misc/`, TTFs in the separate `VazirmatnSoft-Ghalatyab-v1.2.0.zip` release download

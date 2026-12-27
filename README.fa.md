@@ -41,7 +41,7 @@
 ```css
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft%5Bwght%5D.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.1/fonts/webfonts/VazirmatnSoft%5Bwght%5D.woff2') format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -61,14 +61,14 @@ body {
 ```css
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft-Regular.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.1/fonts/webfonts/VazirmatnSoft-Regular.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft-Bold.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.1/fonts/webfonts/VazirmatnSoft-Bold.woff2') format('woff2');
   font-weight: 700;
   font-display: swap;
 }
@@ -118,12 +118,12 @@ body {
 - **Vazirmatn Soft Ghalatyab** فقط خط می‌کشد.
 - **Vazirmatn Soft Ghalatyab Notes** حرف درست را هم زیر حرف غلط می‌نویسد و جایی که نیم‌فاصله جا افتاده، کمان سبز کوچکی می‌گذارد. فاصلهٔ خط‌ها را زیاد بگیرید (حدود ۲٫۵).
 
-نبودن خط یعنی «نمی‌دانم»، نه «درست است»: حدود ۵۰٬۰۰۰ غلط رایج را می‌شناسد و در نام‌ها و واژه‌های کم‌کاربرد ممکن است اشتباه کند. برنامه باید قاعده‌های OpenType و فونت رنگی را پشتیبانی کند (کروم، فایرفاکس و سافاری می‌کنند؛ Google Docs فونت شخصی نمی‌پذیرد). فونت‌های معمولی وزیرمتن نرم هیچ‌کدام از این‌ها را ندارند و حجمشان تغییر نکرده است. هر ۹ وزن: فونت‌های وب (woff2) و CSS در پوشهٔ `misc` هستند و فایل‌های TTF برای نصب در `VazirmatnSoft-Ghalatyab-v1.2.0.zip` در [صفحهٔ انتشار](https://github.com/truthofmatthew/vazirmatn-soft/releases/latest) (هر TTF حدود ۴ مگابایت است، برای همین در مخزن نیستند).
+نبودن خط یعنی «نمی‌دانم»، نه «درست است»: حدود ۵۰٬۰۰۰ غلط رایج را می‌شناسد و در نام‌ها و واژه‌های کم‌کاربرد ممکن است اشتباه کند. برنامه باید قاعده‌های OpenType و فونت رنگی را پشتیبانی کند (کروم، فایرفاکس و سافاری می‌کنند؛ Google Docs فونت شخصی نمی‌پذیرد). فونت‌های معمولی وزیرمتن نرم هیچ‌کدام از این‌ها را ندارند و حجمشان تغییر نکرده است. هر ۹ وزن: فونت‌های وب (woff2) و CSS در پوشهٔ `misc` هستند و فایل‌های TTF برای نصب در `VazirmatnSoft-Ghalatyab-v1.2.1.zip` در [صفحهٔ انتشار](https://github.com/truthofmatthew/vazirmatn-soft/releases/latest) (هر TTF حدود ۴ مگابایت است، برای همین در مخزن نیستند).
 
 ```css
 @font-face {
   font-family: "Vazirmatn Soft Ghalatyab";
-  src: url("https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/misc/Ghalatyab/fonts/webfonts/VazirmatnSoftGhalatyab-Regular.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.1/misc/Ghalatyab/fonts/webfonts/VazirmatnSoftGhalatyab-Regular.woff2") format("woff2");
 }
 textarea { font-family: "Vazirmatn Soft Ghalatyab"; }
 ```

@@ -33,7 +33,7 @@ The variable font has every weight from 100 to 900 in one file. Add this to your
 ```css
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft%5Bwght%5D.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.1/fonts/webfonts/VazirmatnSoft%5Bwght%5D.woff2') format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -49,14 +49,14 @@ To use separate files per weight instead, add one `@font-face` for each weight y
 ```css
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft-Regular.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.1/fonts/webfonts/VazirmatnSoft-Regular.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft-Bold.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.1/fonts/webfonts/VazirmatnSoft-Bold.woff2') format('woff2');
   font-weight: 700;
   font-display: swap;
 }
@@ -100,12 +100,12 @@ These two editions carry the proofreading rules of [Ghalatyab](https://github.co
 - **Vazirmatn Soft Ghalatyab** draws only the lines.
 - **Vazirmatn Soft Ghalatyab Notes** also writes the right letter under the wrong one, and a small green bow where a half-space is missing. Give it generous line spacing (about 2.5).
 
-No line doesn't mean the word is right: it knows about 50,000 common mistakes, and it can be wrong on names and rare words. The app needs OpenType contextual rules and colour fonts (Chrome, Firefox and Safari do; Google Docs doesn't accept your own fonts). The normal Vazirmatn Soft fonts don't include any of this and stay the same size. All 9 weights: web fonts (woff2) and CSS are in `misc/`, and the installable TTFs are in `VazirmatnSoft-Ghalatyab-v1.2.0.zip` on the [release page](https://github.com/truthofmatthew/vazirmatn-soft/releases/latest) (each TTF is about 4 MB, so they're kept out of the repo).
+No line doesn't mean the word is right: it knows about 50,000 common mistakes, and it can be wrong on names and rare words. The app needs OpenType contextual rules and colour fonts (Chrome, Firefox and Safari do; Google Docs doesn't accept your own fonts). The normal Vazirmatn Soft fonts don't include any of this and stay the same size. All 9 weights: web fonts (woff2) and CSS are in `misc/`, and the installable TTFs are in `VazirmatnSoft-Ghalatyab-v1.2.1.zip` on the [release page](https://github.com/truthofmatthew/vazirmatn-soft/releases/latest) (each TTF is about 4 MB, so they're kept out of the repo).
 
 ```css
 @font-face {
   font-family: "Vazirmatn Soft Ghalatyab";
-  src: url("https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/misc/Ghalatyab/fonts/webfonts/VazirmatnSoftGhalatyab-Regular.woff2") format("woff2");
+  src: url("https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.1/misc/Ghalatyab/fonts/webfonts/VazirmatnSoftGhalatyab-Regular.woff2") format("woff2");
 }
 textarea { font-family: "Vazirmatn Soft Ghalatyab"; }
 ```
