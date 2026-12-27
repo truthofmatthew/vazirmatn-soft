@@ -41,7 +41,7 @@
 ```css
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.1.2/fonts/webfonts/VazirmatnSoft%5Bwght%5D.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft%5Bwght%5D.woff2') format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -61,14 +61,14 @@ body {
 ```css
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.1.2/fonts/webfonts/VazirmatnSoft-Regular.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft-Regular.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.1.2/fonts/webfonts/VazirmatnSoft-Bold.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft-Bold.woff2') format('woff2');
   font-weight: 700;
   font-display: swap;
 }
@@ -108,6 +108,27 @@ body {
 | `Non-Latin` | Vazirmatn Soft NL | فقط فارسی/عربی، بدون حروف لاتین (فایل کوچک‌تر؛ آن را با فونت لاتین دلخواه خود همراه کنید) |
 | `Farsi-Digits` | Vazirmatn Soft FD | اعداد لاتین ۰ تا ۹ به‌صورت اعداد فارسی نمایش داده می‌شوند |
 | `UI-Non-Latin`، `UI-Farsi-Digits`، `Farsi-Digits-Non-Latin`، `UI-Farsi-Digits-Non-Latin` | Vazirmatn Soft UI NL، UI FD، FD NL، UI FD NL | ترکیب نسخه‌های بالا |
+| `Ghalatyab` | Vazirmatn Soft Ghalatyab | زیر غلط‌های املایی و نیم‌فاصله‌های جاافتاده خط می‌کشد (پایین‌تر را ببینید) |
+| `Ghalatyab-Notes` | Vazirmatn Soft Ghalatyab Notes | همان، و حرف درست را ریز و سبز زیر حرف غلط می‌نویسد |
+
+### غلط‌یاب: فونتی که زیر غلط‌ها خط می‌کشد
+
+این دو نسخه قاعده‌های [غلط‌یاب](https://github.com/mallahyari/ghalatyab)، اثر [Mehdi Allahyari](https://github.com/mallahyari)، را دارند. اگر «گزاشتم»، «می روم» یا «حاظر» بنویسید، زیر واژه خط قرمز می‌آید؛ «اين» با ي عربی خط آبی می‌گیرد. قاعده‌ها داخل خود فونت‌اند، پس نه برنامه‌ای لازم است و نه اینترنت، و متن شما هیچ‌وقت عوض نمی‌شود: اگر کپی کنید، همان چیزی را می‌گیرید که نوشته‌اید.
+
+- **Vazirmatn Soft Ghalatyab** فقط خط می‌کشد.
+- **Vazirmatn Soft Ghalatyab Notes** حرف درست را هم زیر حرف غلط می‌نویسد و جایی که نیم‌فاصله جا افتاده، کمان سبز کوچکی می‌گذارد. فاصلهٔ خط‌ها را زیاد بگیرید (حدود ۲٫۵).
+
+نبودن خط یعنی «نمی‌دانم»، نه «درست است»: حدود ۵۰٬۰۰۰ غلط رایج را می‌شناسد و در نام‌ها و واژه‌های کم‌کاربرد ممکن است اشتباه کند. برنامه باید قاعده‌های OpenType و فونت رنگی را پشتیبانی کند (کروم، فایرفاکس و سافاری می‌کنند؛ Google Docs فونت شخصی نمی‌پذیرد). فونت‌های معمولی وزیرمتن نرم هیچ‌کدام از این‌ها را ندارند و حجمشان تغییر نکرده است. هر ۹ وزن: فونت‌های وب (woff2) و CSS در پوشهٔ `misc` هستند و فایل‌های TTF برای نصب در `VazirmatnSoft-Ghalatyab-v1.2.0.zip` در [صفحهٔ انتشار](https://github.com/truthofmatthew/vazirmatn-soft/releases/latest) (هر TTF حدود ۴ مگابایت است، برای همین در مخزن نیستند).
+
+```css
+@font-face {
+  font-family: "Vazirmatn Soft Ghalatyab";
+  src: url("https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/misc/Ghalatyab/fonts/webfonts/VazirmatnSoftGhalatyab-Regular.woff2") format("woff2");
+}
+textarea { font-family: "Vazirmatn Soft Ghalatyab"; }
+```
+
+همهٔ اعتبار فهرست واژه‌ها و ایدهٔ گذاشتن آن‌ها در فونت از آنِ Mehdi Allahyari است؛ برای اینکه قاعده‌ها چطور ساخته و آزموده شده‌اند، مخزن او را ببینید.
 
 ### در عمل
 
@@ -242,6 +263,7 @@ cd sources && gftools builder config.yaml   # خروجی در fonts/
 
 - **وزیرمتن** اثر [صابر راستی‌کردار](https://github.com/rastikerdar/vazirmatn).
 - **حروف لاتین** از [Roboto](https://github.com/googlefonts/roboto-classic) اثر کریستین رابرتسون.
+- **قاعده‌های غلط‌یابی** در نسخه‌های Ghalatyab اثر [Mehdi Allahyari](https://github.com/mallahyari/ghalatyab).
 - **وزیرمتن نرم** اثر [متیو](https://github.com/truthofmatthew).
 
 این فونت مانند وزیرمتن تحت مجوز [SIL Open Font License 1.1](OFL.txt) منتشر شده است: استفاده در کارهای شخصی و تجاری، تغییر و انتشار آن آزاد است؛ نسخه‌های تغییریافته هم باید تحت همین مجوز بمانند و فروش خود فونت به‌تنهایی مجاز نیست.

@@ -33,7 +33,7 @@ The variable font has every weight from 100 to 900 in one file. Add this to your
 ```css
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.1.2/fonts/webfonts/VazirmatnSoft%5Bwght%5D.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft%5Bwght%5D.woff2') format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -49,14 +49,14 @@ To use separate files per weight instead, add one `@font-face` for each weight y
 ```css
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.1.2/fonts/webfonts/VazirmatnSoft-Regular.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft-Regular.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
   font-family: 'Vazirmatn Soft';
-  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.1.2/fonts/webfonts/VazirmatnSoft-Bold.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/fonts/webfonts/VazirmatnSoft-Bold.woff2') format('woff2');
   font-weight: 700;
   font-display: swap;
 }
@@ -90,6 +90,27 @@ The `misc/` folder has the same editions as Vazirmatn, each as its own family so
 | `Non-Latin` | Vazirmatn Soft NL | Persian/Arabic only, without Latin letters (smaller files; pair it with your own Latin font) |
 | `Farsi-Digits` | Vazirmatn Soft FD | Latin digits 0–9 are shown as Persian digits ۰–۹ |
 | `UI-Non-Latin`, `UI-Farsi-Digits`, `Farsi-Digits-Non-Latin`, `UI-Farsi-Digits-Non-Latin` | Vazirmatn Soft UI NL, UI FD, FD NL, UI FD NL | Combinations of the above |
+| `Ghalatyab` | Vazirmatn Soft Ghalatyab | Underlines Persian spelling and half-space mistakes as you type (see below) |
+| `Ghalatyab-Notes` | Vazirmatn Soft Ghalatyab Notes | The same, and writes the right letter small and green under the wrong one |
+
+### Ghalatyab: a font that underlines mistakes
+
+These two editions carry the proofreading rules of [Ghalatyab](https://github.com/mallahyari/ghalatyab) by [Mehdi Allahyari](https://github.com/mallahyari). Type «گزاشتم», «می روم» or «حاظر» and a red line appears under the word; «اين» typed with the Arabic ي gets a blue one. The rules live inside the font, so there's no app and no internet involved, and your text is never changed: copy it and you get exactly what you typed.
+
+- **Vazirmatn Soft Ghalatyab** draws only the lines.
+- **Vazirmatn Soft Ghalatyab Notes** also writes the right letter under the wrong one, and a small green bow where a half-space is missing. Give it generous line spacing (about 2.5).
+
+No line doesn't mean the word is right: it knows about 50,000 common mistakes, and it can be wrong on names and rare words. The app needs OpenType contextual rules and colour fonts (Chrome, Firefox and Safari do; Google Docs doesn't accept your own fonts). The normal Vazirmatn Soft fonts don't include any of this and stay the same size. All 9 weights: web fonts (woff2) and CSS are in `misc/`, and the installable TTFs are in `VazirmatnSoft-Ghalatyab-v1.2.0.zip` on the [release page](https://github.com/truthofmatthew/vazirmatn-soft/releases/latest) (each TTF is about 4 MB, so they're kept out of the repo).
+
+```css
+@font-face {
+  font-family: "Vazirmatn Soft Ghalatyab";
+  src: url("https://cdn.jsdelivr.net/gh/truthofmatthew/vazirmatn-soft@v1.2.0/misc/Ghalatyab/fonts/webfonts/VazirmatnSoftGhalatyab-Regular.woff2") format("woff2");
+}
+textarea { font-family: "Vazirmatn Soft Ghalatyab"; }
+```
+
+All credit for the word lists and the idea of putting them in a font goes to Mehdi Allahyari; see his repo for how the rules were made and tested.
 
 ### In use
 
@@ -180,6 +201,7 @@ cd sources && gftools builder config.yaml   # fonts go to fonts/
 
 - **Vazirmatn** by [Saber Rastikerdar](https://github.com/rastikerdar/vazirmatn).
 - **Latin** glyphs from [Roboto](https://github.com/googlefonts/roboto-classic) by Christian Robertson.
+- **Ghalatyab** proofreading rules in the Ghalatyab editions by [Mehdi Allahyari](https://github.com/mallahyari/ghalatyab).
 - **Vazirmatn Soft** by [Matthew](https://github.com/truthofmatthew).
 
 Licensed under the [SIL Open Font License 1.1](OFL.txt), like Vazirmatn. You can use it in personal and commercial work, modify it and share it. Modified versions must stay under the OFL, and the font can't be sold on its own.
