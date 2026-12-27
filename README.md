@@ -97,6 +97,8 @@ The `misc/` folder has the same editions as Vazirmatn, each as its own family so
 
 ### Ghalatyab: a font that underlines mistakes
 
+<img src="docs/images/ghalatyab-typing.gif" alt="Typing in Vazirmatn Soft Ghalatyab Notes: red lines appear under گزاشتم, می روم and حاظر, with the right letters in green" width="880">
+
 These two editions carry the proofreading rules of [Ghalatyab](https://github.com/mallahyari/ghalatyab) by [Mehdi Allahyari](https://github.com/mallahyari). Type «گزاشتم», «می روم» or «حاظر» and a red line appears under the word; «اين» typed with the Arabic ي gets a blue one. The rules live inside the font, so there's no app and no internet involved, and your text is never changed: copy it and you get exactly what you typed.
 
 - **Vazirmatn Soft Ghalatyab** draws only the lines.

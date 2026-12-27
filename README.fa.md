@@ -115,6 +115,12 @@ body {
 
 ### غلط‌یاب: فونتی که زیر غلط‌ها خط می‌کشد
 
+</div>
+
+<img src="docs/images/ghalatyab-typing.gif" alt="تایپ با Vazirmatn Soft Ghalatyab Notes: زیر گزاشتم، می روم و حاظر خط قرمز می‌آید و حرف درست سبز نوشته می‌شود" width="880">
+
+<div dir="rtl" align="right">
+
 این دو نسخه قاعده‌های [غلط‌یاب](https://github.com/mallahyari/ghalatyab)، اثر [Mehdi Allahyari](https://github.com/mallahyari)، را دارند. اگر «گزاشتم»، «می روم» یا «حاظر» بنویسید، زیر واژه خط قرمز می‌آید؛ «اين» با ي عربی خط آبی می‌گیرد. قاعده‌ها داخل خود فونت‌اند، پس نه برنامه‌ای لازم است و نه اینترنت، و متن شما هیچ‌وقت عوض نمی‌شود: اگر کپی کنید، همان چیزی را می‌گیرید که نوشته‌اید.
 
 - **Vazirmatn Soft Ghalatyab** فقط خط می‌کشد.
