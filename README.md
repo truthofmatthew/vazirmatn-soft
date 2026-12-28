@@ -114,6 +114,14 @@ No line doesn't mean the word is right: it knows about 50,000 common mistakes, a
 textarea { font-family: "Vazirmatn Soft Ghalatyab"; }
 ```
 
+**How to use it**
+
+- **How it works:** a font can change a letter's shape depending on its neighbours; that's how Persian letters join. Ghalatyab uses the same OpenType feature (contextual alternates, `calt`) to draw a line under words it knows are wrong.
+- **On your computer:** install the TTFs from the zip, choose *Vazirmatn Soft Ghalatyab* (or *… Notes*) and type. Checked in Chrome, Firefox, Safari and TextEdit.
+- **Microsoft Word (not tested yet):** choose the font. If no lines appear, open the Font dialog (Ctrl+D, or ⌘+D on a Mac), go to *Advanced* and tick *Use Contextual Alternates*. Check that the text's language is Persian under *Review › Language*: text marked as Arabic or Urdu gets no lines. If you try it, please open an issue to say whether it worked.
+- **Google Docs** can't use your own fonts: fix the text in the box on the [Vazirmatn Soft page](https://truthofmatthew.com/projects/vazirmatn-soft/#ghalatyab) and paste it back.
+- **Fixing words:** a font can only draw, it can't change your text. The page's box has click-to-fix buttons that use Ghalatyab's own fixer (`docs/fix.js` in his repo), with the same rules as the font.
+
 All credit for the word lists and the idea of putting them in a font goes to Mehdi Allahyari; see his repo for how the rules were made and tested.
 
 ### In use
